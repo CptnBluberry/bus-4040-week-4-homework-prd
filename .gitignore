@@ -1,0 +1,32 @@
+# Class Documentation
+classdocs/
+**/classdocs/
+**/docs/classdocs/
+
+# Class documentation files
+*.classdoc
+classdoc*.md
+classdoc*.html
+classdoc*.rst
+classdoc*.txt
+
+# Common documentation directories that may contain class docs
+docs/class/
+documentation/class/
+
+# Build output directories (often contain generated docs)
+dist/
+build/
+out/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
